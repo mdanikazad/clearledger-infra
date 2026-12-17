@@ -1,7 +1,7 @@
 # GitOps source for ArgoCD (clearledger-infra). CI updates image tags here only.
 # Deployments use placeholders (clearledger/*:gitops); Kustomize maps to registry + SHA.
 #
-# Stage 1.3: replace YOUR_DOCKERHUB_USERNAME below with your Docker Hub user before first push.
+# Stage 1.3: replace 822800 below with your Docker Hub user before first push.
 apiVersion: kustomize.config.k8s.io/v1beta1
 kind: Kustomization
 
@@ -26,14 +26,14 @@ resources:
 
 images:
   - name: clearledger/auth-service
-    newName: docker.io/YOUR_DOCKERHUB_USERNAME/clearledger-auth-service
+    newName: docker.io/822800/clearledger-auth-service
     newTag: v0.1.0
   - name: clearledger/ledger-service
-    newName: docker.io/YOUR_DOCKERHUB_USERNAME/clearledger-ledger-service
+    newName: docker.io/822800/clearledger-ledger-service
     newTag: v0.1.0
   - name: clearledger/notification-service
-    newName: docker.io/YOUR_DOCKERHUB_USERNAME/clearledger-notification-service
+    newName: docker.io/822800/clearledger-notification-service
     newTag: v0.1.0
   - name: clearledger/frontend
-    newName: docker.io/YOUR_DOCKERHUB_USERNAME/clearledger-frontend
+    newName: docker.io/822800/clearledger-frontend
     newTag: v0.1.0
